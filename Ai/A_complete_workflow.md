@@ -98,7 +98,8 @@ chown 100000:100000 -R /workspace/models
 
 ref
 - https://www.youtube.com/watch?v=cnQnGz5ezGo : Claude crée mes Vidéos de A à Z
-- https://www.youtube.com/watch?v=_ln5ssCFm6Q : Générer des vidéos 100 % IA automatiquement avec N8N (Kling + Minimax + Template Gratuit) 
+- https://www.youtube.com/watch?v=_ln5ssCFm6Q : Générer des vidéos 100 % IA automatiquement avec N8N (Kling + Minimax + Template Gratuit)
+  + https://www.youtube.com/@BaptIA (Baptiste Simard)
 - https://github.com/purzbeats/lora_tester/blob/master/.claude/skills/comfy_workflows/skill.md
 
 
