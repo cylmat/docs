@@ -67,6 +67,8 @@ Foundry Toolkit (building, testing, deploying, evaluating, and monitoring AI app
 - https://fal.ai ++
 
 - https://create.wan.video
+- https://davinci.ai
+- https://dreamina.capcut.com
 - https://elevenlabs.io: voix synchro
 - https://heygen.com: Présentateur / influenceur ai
 - https://piclumen.com
