@@ -76,7 +76,23 @@ Foundry Toolkit (building, testing, deploying, evaluating, and monitoring AI app
 
 ## Tools
 
-https://www.tavily.com: "Perplexity-like", search across the web
+Video
+> runway
+> kaiber
+> pika
+
+Search
+> https://www.tavily.com: "Perplexity-like", search across the web
+
+Music
+> Sunoai
+> soundraw
+> riffusion: ai music generator
+
+Company
+> Fiverr
+> upwork
+
 
 ## Social medias
 
