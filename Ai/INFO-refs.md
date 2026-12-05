@@ -1,5 +1,14 @@
 # REF
 
+
+In-Dis-Pen-Sable
+```
+-> Aquérir des clients de façon prévisible et rentable !
+Demande, Offre, Distribution, Délivrance  (DODD)
+Un produit médiocre avec bon marketing BAT un bon produit sans distribution
+-> Trouver une niche avec beaucoup de demande et peu de concurrence !
+```
+
 --------
 - CODE -
 --------
