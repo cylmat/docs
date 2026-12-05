@@ -66,6 +66,7 @@ Foundry Toolkit (building, testing, deploying, evaluating, and monitoring AI app
 
 - https://elevenlabs.io
 - https://fal.ai ++
+- https://opengen.ai
 - https://varg.ai
 
 ## Social medias
