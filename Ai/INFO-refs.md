@@ -1,5 +1,9 @@
 # REF
 
+--------
+- CODE -
+--------
+
 ## Awesome
 - https://awesome-copilot.github.com
   + https://github.com/dfinke/awesome-copilot-chatmodes
@@ -43,10 +47,6 @@ Collaboratif
 - https://www.genaicore.com (api.genaicore.com)
 - https://www.litellm.ai
 
-## Social medias
-
-- https://socialblade.com: Analytics made easy
-
 ## VsCode
 
 Foundry Toolkit (building, testing, deploying, evaluating, and monitoring AI applications and agents)
@@ -56,4 +56,19 @@ Foundry Toolkit (building, testing, deploying, evaluating, and monitoring AI app
 
 - https://wisprflow.ai: Parle, Claude écrit
 - https://rea.tools/: Reverse engineering
+
+
+----------
+- VIDEOS -
+----------
+
+## Creation
+
+- https://fal.ai
+- https://varg.ai
+
+## Social medias
+
+- https://socialblade.com: Analytics made easy
+
 
