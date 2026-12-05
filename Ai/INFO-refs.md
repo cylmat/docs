@@ -43,6 +43,10 @@ Collaboratif
 - https://www.genaicore.com (api.genaicore.com)
 - https://www.litellm.ai
 
+## Social medias
+
+- https://socialblade.com: Analytics made easy
+
 ## VsCode
 
 Foundry Toolkit (building, testing, deploying, evaluating, and monitoring AI applications and agents)
