@@ -69,6 +69,7 @@ Foundry Toolkit (building, testing, deploying, evaluating, and monitoring AI app
 - https://create.wan.video
 - https://elevenlabs.io: voix synchro
 - https://heygen.com: Présentateur / influenceur ai
+- https://openart.ai
 - https://opengen.ai
 - https://varg.ai : multi-ai
 
