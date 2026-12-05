@@ -60,6 +60,18 @@ Pour vous aider à cadrer votre projet, dites-moi :
 Avez-vous déjà une cible ou une industrie préférée (ex: créateurs de contenu, agences, comptables, logistique...) ?
 Préférez-vous une approche No-Code / Micro-SaaS rapide à lancer ou un projet technologique plus lourd avec du code sur mesure ?
 
+## WORKFLOW EXEMPLE
+
+ref
+- https://www.youtube.com/watch?v=_ln5ssCFm6Q: Générer des vidéos 100 % IA automatiquement avec N8N (Kling + Minimax) 
+
+1. Initialisation / Génération d'histoire
+  - Schedule Trigger -> GSheet -> GDrive 
+    -> Agent Generator [OpenChat + Tavily + Output parser]
+2. Génération d'image
+  - Split out -> (Limit) -> GDrive image -> OpenaI Generator -> GDrive upload
+
 --------------------
 ## Ref
 - https://ai-creator-system.fr: Créer et monétiser un influenceur AI
+
