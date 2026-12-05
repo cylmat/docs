@@ -1,5 +1,13 @@
 # COMPLETE WORKFLOW
 
+In-Dis-Pen-Sable
+```
+-> Aquérir des clients de façon prévisible et rentable !
+-> Trouver une niche avec beaucoup de demande et peu de concurrence !
+```
+
+
+------------------------
 🛠️ Scénario "Freemium"
 
 * Déclencheur : Collez le script généré par Claude dans une ligne Google Sheets.
