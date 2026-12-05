@@ -93,6 +93,9 @@ Foundry Toolkit (building, testing, deploying, evaluating, and monitoring AI app
 AI Influencor
 - https://alexya.ai: Create your AI influencer.Make her go viral.
 
+Montage
+- https://frameai.studio
+
 Video
 * runway
 * kaiber
