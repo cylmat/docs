@@ -75,6 +75,7 @@ Foundry Toolkit (building, testing, deploying, evaluating, and monitoring AI app
 ## Creation
 
 + https://fal.ai ++
++ https://mage.space ++
 
 - https://ai.byteplus.com
 - https://create.wan.video
