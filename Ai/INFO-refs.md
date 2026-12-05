@@ -30,7 +30,8 @@ Un produit médiocre avec bon marketing BAT un bon produit sans distribution
 - https://langchain.com/langgraph
 - https://microsoft.github.io/autogen/stable/
 - https://github.com/openai/swarm
-- 
+- https://vercel.com
+
 Cli
 - https://herdr.dev
 - https://onorca.dev
@@ -67,10 +68,19 @@ Foundry Toolkit (building, testing, deploying, evaluating, and monitoring AI app
 - https://wisprflow.ai: Parle, Claude écrit
 - https://rea.tools/: Reverse engineering
 
+Make app
+- https://ionos.fr
+- https://lovable.dev
 
+
+
+
+
+---------------------------
 ----------
 - VIDEOS -
 ----------
+---------------------------
 
 ## Creation
 
