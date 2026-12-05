@@ -134,18 +134,49 @@ Ajoute la voix off en francais. Budget maximum: 10€. Donne-moi le coût avant 
 ```
 
 
-## WORKFLOW EXEMPLE
+---------------------
+## workflow usual
 
-ref
-- https://www.youtube.com/watch?v=_ln5ssCFm6Q: Générer des vidéos 100 % IA automatiquement avec N8N (Kling + Minimax) 
+Créer une vidéo produit avec IA en 2026 : 
+Le workflow habituel tient en 7 étapes, avec une relecture humaine à chaque phase importante :
 
-1. Initialisation / Génération d'histoire
-  - Schedule Trigger -> GSheet -> GDrive 
-    -> Agent Generator [OpenChat + Tavily + Output parser]
-2. Génération d'image
-  - Split out -> (Limit) -> GDrive image -> OpenaI Generator -> GDrive upload
+- Définir le brief : objectif (informer, divertir, vendre), public, plateforme, durée, format et appel à l’action.
+- Écrire le script : prévoir une accroche dès le début, une idée principale, puis une conclusion ou un appel à l’action.
+- Préparer le storyboard : découper le script en scènes et préciser, pour chacune, le visuel, le texte à l’écran et l’action.
+- Générer les éléments : créer les images ou clips, puis la voix off, les sons ou la musique si nécessaire.
+Il est souvent plus simple de générer des plans courts séparément et de retenir les meilleures versions.
+- Monter la vidéo : assembler les plans, régler le rythme, ajouter sous-titres, titres, musique et effets sonores.
+- Vérifier et décliner : contrôler le rendu, l’exactitude du message, les droits d’utilisation et la transparence requise; exporter ensuite les formats adaptés aux plateformes.
+- Publier et mesurer : rédiger la légende, programmer ou publier, puis observer les résultats pour améliorer les prochaines vidéos.
 
-3. 
+-
 
-- openai - image
-- https://fal.ai image to video
+Mettre en place un workflow automatisé de génération de vidéos YouTube par intelligence artificielle repose généralement sur une architecture en plusieurs étapes, allant de la recherche d'idées jusqu’à la publication.
+Voici les grandes étapes et les outils standards pour structurer votre chaîne (du mode « semi-automatisé » au mode « 100 % automatique ») :
+Les 5 étapes du workflow automatisé
+
+1. Planification et idéation
+• Objectif : Trouver des sujets tendance, analyser la concurrence et rédiger les angles narratifs.
+  • Outils : 
+  • Tableaux de bord centralisés (comme une base de données Airtable ou Notion pour stocker les idées). 
+  • Agents IA ou LLM (comme ChatGPT, Claude ou Mistral) reliés à des outils de recherche web (type Tavily) pour scraper les tendances.
+2. Rédaction du script et des prompts
+  • Objectif : Transformer une idée brute en un script structuré (hook, développement, appel à l'action) et générer les prompts pour les images/vidéos.• Outils : 
+  • OpenAI / Claude pour le script et le découpage plan par plan. 
+  • Génération simultanée de métadonnées optimisées SEO (titres, descriptions, tags, chapitrage).
+3. Production audio (Voix off et ambiance)
+  • Objectif : Créer une voix réaliste avec des intonations naturelles et ajouter une bande sonore.• Outils : 
+  • ElevenLabs (clonage vocal ou voix pré-faites ultra-réalistes avec gestion des émotions). 
+  • Suno AI ou outils similaires pour générer des musiques de fond libres de droit.
+4. Génération visuelle et montage
+  • Objectif : Produire les séquences vidéo (B-roll, avatars, illustrations) et synchroniser l'ensemble.
+  • Approches possibles : 
+  • Option « Tout-en-un » (le plus simple) : Des plateformes comme InVideo AI ou HeyGen génèrent la vidéo complète (script + voix + visuels + sous-titres) à partir d'un seul prompt. 
+  • Option « Multi-outils / Spécialisée » : Génération des plans avec Kling, Runway, Google Veo ou Dreamina, puis assemblage.
+  • Option « Sans visage » (Faceless) : Utilisation d'extensions ou de logiciels dédiés pour automatiser l'enchaînement des clips.
+5. Orchestration et publication (No-Code)
+  • Objectif : Relier toutes les briques logicielles pour que le processus s'exécute tout seul (parfois en un seul clic ou durant la nuit).
+  • Outils : 
+  • n8n (ou Make) pour créer des workflows automatisés (Webhooks, API OpenAI, génération vocale, dépôt sur YouTube Studio). 
+  • Création automatique de miniatures (Thumbnails) via des scripts connectés à des générateurs d'images.
+
