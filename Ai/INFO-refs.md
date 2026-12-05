@@ -73,6 +73,10 @@ Foundry Toolkit (building, testing, deploying, evaluating, and monitoring AI app
 - https://opengen.ai
 - https://varg.ai : multi-ai
 
+## Tools
+
+https://www.tavily.com: "Perplexity-like", search across the web
+
 ## Social medias
 
 - https://socialblade.com: Analytics made easy
