@@ -64,8 +64,9 @@ Foundry Toolkit (building, testing, deploying, evaluating, and monitoring AI app
 
 ## Creation
 
-- https://fal.ai ++
++ https://fal.ai ++
 
+- https://ai.byteplus.com
 - https://create.wan.video
 - https://davinci.ai
 - https://dreamina.capcut.com
