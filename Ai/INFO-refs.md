@@ -40,6 +40,7 @@ Cli
 ## MCP
 
 - https://mcp.so
+- https://mcpmarket.com
 
 ## Providers / AI gateway
 
