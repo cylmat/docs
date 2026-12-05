@@ -116,7 +116,11 @@ Music
 * soundraw
 * riffusion: ai music generator
 
-Company
+Freelance
+* https://codeur.com
+* https://comeup.com
+* https://freelancer.com
+* https://malt.fr
 * Fiverr
 * upwork
 
