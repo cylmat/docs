@@ -119,6 +119,8 @@ Company
 * Fiverr
 * upwork
 
+Talk
+- https://wisprflow.ai
 
 ## Social medias
 
