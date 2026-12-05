@@ -39,6 +39,7 @@ Cli
 
 ## MCP
 
+- https://allmcpservers.com
 - https://mcp.so
 - https://mcpmarket.com
 
