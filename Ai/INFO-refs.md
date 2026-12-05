@@ -83,6 +83,7 @@ Foundry Toolkit (building, testing, deploying, evaluating, and monitoring AI app
 - https://dreamina.capcut.com
 - https://elevenlabs.io: voix synchro
 - https://heygen.com: Présentateur / influenceur ai
+- https://invideo.io
 - https://piclumen.com
 - https://openart.ai
 - https://opengen.ai
