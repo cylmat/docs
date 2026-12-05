@@ -92,9 +92,11 @@ Foundry Toolkit (building, testing, deploying, evaluating, and monitoring AI app
 
 AI Influencor
 - https://alexya.ai: Create your AI influencer.Make her go viral.
+- https://hyperframes.heygen.com
 
 Montage
 - https://frameai.studio
+- https://www.remotion.dev: Create videos & motion graphics with React.
 
 Video
 * runway
