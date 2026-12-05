@@ -77,25 +77,25 @@ Foundry Toolkit (building, testing, deploying, evaluating, and monitoring AI app
 ## Tools
 
 Video
-> runway
-> kaiber
-> pika
+* runway
+* kaiber
+* pika
 - Simplicité, bonne cohérence > **ChatGPT (génération d'images)** ou **Gemini** : on peut itérer dans une même conversation, ce qui aide à garder le style
 - Qualité artistique, style très travaillé > **Midjourney** avec `--sref` (référence de style) et `--cref`/référence de personnage
 - Contrôle maximal, personnages identiques > **Stable Diffusion / Flux** avec un **LoRA** entraîné sur votre personnage (via ComfyUI ou des services comme Leonardo, Scenario, Krea)
 - Éditer une image en gardant le reste > **Flux Kontext**, **Nano Banana (Gemini)** ou **Seedream** : ils permettent de modifier une scène en conservant le personnage
 
 Search
-> https://www.tavily.com: "Perplexity-like", search across the web
+* https://www.tavily.com: "Perplexity-like", search across the web
 
 Music
-> Sunoai
-> soundraw
-> riffusion: ai music generator
+* Sunoai
+* soundraw
+* riffusion: ai music generator
 
 Company
-> Fiverr
-> upwork
+* Fiverr
+* upwork
 
 
 ## Social medias
