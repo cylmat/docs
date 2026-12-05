@@ -14,23 +14,18 @@
 - https://opencode.ai/v2/docs
 - https://openagents.org
 
-## Audio / Videos creation
-
-- https://openart.ai
-
 ## Orchestration
 
 - https://crewai.com: "métaphore de l’équipe humaine."
+- https://dust.tt
 - https://langchain.com/langgraph
 - https://microsoft.github.io/autogen/stable/
 - https://github.com/openai/swarm
-
+- 
 Cli
-- https://herdr.dev/
-- https://www.onorca.dev/
-
-Collaboratif
-- https://dust.tt
+- https://herdr.dev
+- https://onorca.dev
+- https://wmux.org
 
 ## Customization
 
@@ -42,10 +37,14 @@ Collaboratif
 - https://agenticskills.io
 - https://verified-skill.com
 
+## MCP
+
+- https://mcp.so
+
 ## Providers / AI gateway
 
-- https://www.genaicore.com (api.genaicore.com)
-- https://www.litellm.ai
+- https://genaicore.com (api.genaicore.com)
+- https://litellm.ai
 
 ## VsCode
 
