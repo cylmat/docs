@@ -63,16 +63,6 @@ Cli
 Foundry Toolkit (building, testing, deploying, evaluating, and monitoring AI applications and agents)
 - https://code.visualstudio.com/docs/intelligentapps/overview
 
-## Tools
-
-- https://wisprflow.ai: Parle, Claude écrit
-- https://rea.tools: Reverse engineering
-- https://openclaude.homes: Claude-flow for any agent
-
-Make app
-- https://ionos.fr
-- https://lovable.dev
-
 
 
 
