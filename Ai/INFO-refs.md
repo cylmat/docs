@@ -66,7 +66,8 @@ Foundry Toolkit (building, testing, deploying, evaluating, and monitoring AI app
 ## Tools
 
 - https://wisprflow.ai: Parle, Claude écrit
-- https://rea.tools/: Reverse engineering
+- https://rea.tools: Reverse engineering
+- https://openclaude.homes: Claude-flow for any agent
 
 Make app
 - https://ionos.fr
