@@ -9,6 +9,9 @@ Un produit médiocre avec bon marketing BAT un bon produit sans distribution
 -> Trouver une niche avec beaucoup de demande et peu de concurrence !
 ```
 
+Claude constitution
+- https://anthropic.com/constitution
+
 --------
 - CODE -
 --------
