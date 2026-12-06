@@ -28,7 +28,8 @@
 
 ### ▣ Light
 - https://github.com/typicode/lowdb
-- https://www.sqlite.org
+- https://pglite.dev
+- https://sqlite.org
 
 ### ▣ No-Sql
 - https://docs.couchdb.org: Open-source document-oriented NoSQL database
