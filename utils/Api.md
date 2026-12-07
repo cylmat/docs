@@ -2,6 +2,7 @@
 ### * Coding *
 
 - https://grpc.io : A high performance, open source universal RPC framework
+- https://odata.org: the best way to REST
 
 Php  
 - https://github.com/nelmio/NelmioApiDocBundle: Generate documentation  
