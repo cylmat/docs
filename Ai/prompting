@@ -1,0 +1,20 @@
+# prompting
+
+
+Ce qui consomme beaucoup: 
+- historique de conversation (exponentiel)
+- les pièces jointes
+
+Tips
+```
+Résume tout ce que nous avons fait d'important ici sous forme de "fiche projet" en 300 - 400 tokens maximum : objectifs, décisions clés, état actuel et trois prochaines actions -> puis ouvre une autre conversation
+Upload le fichier, "Créer un fichier .md de ce fichier .pdf -> puis ouvre une autre conversation
+Utiliser les "projets" et "mémoire" Claude
+```
+
+Exemple
+
+- historique ~10000 tokens
+- prompt ~8000 tokens
+- skills ~4000 tokens
+- contenu d'un pdf ~7000 tokens
