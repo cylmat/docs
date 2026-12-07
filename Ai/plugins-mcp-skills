@@ -1,17 +1,3 @@
------------
-# PLUGINS #
------------
-
-ref
-- https://code.visualstudio.com/docs/agent-customization/agent-plugins
-
--------
-# MCP #
--------
-
-- https://mcpmarket.com/
-- https://mcpservers.org/fr/
-
 ----------
 # SKILLS #
 ----------
@@ -25,10 +11,11 @@ ref
     SKILL.md
     ...
 
-ref
+## ref
 - https://aihero.dev/skills
 - https://skills.sh: https://github.com/vercel-labs/skills
 - other paid: (aiskill.market, agensi.io)
+
 
 ``
 Un skill garde son intérêt pour ce que le modèle ne peut pas deviner :
@@ -87,3 +74,19 @@ use direct module, or claude plugin, or skills.sh, ex for https://impeccable.sty
 - Design the UI      : Impeccable (deslopify)
 - Polish the details : Make Interface Feel Better
 - Check the quality  : Thermo-Nuclear
+
+
+
+-----------
+# PLUGINS #
+-----------
+
+ref
+- https://code.visualstudio.com/docs/agent-customization/agent-plugins
+
+-------
+# MCP #
+-------
+
+- https://mcpmarket.com/
+- https://mcpservers.org/fr/
