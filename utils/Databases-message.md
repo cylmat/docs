@@ -6,9 +6,9 @@
 - https://hbase.apache.org: Big data store
 
 ### ▣ Cloud
-* https://www.cloudamqp.com
-* https://www.elephantsql.com
-* https://www.memcachier.com: most advanced managed Memcache
+* https://cloudamqp.com
+* https://elephantsql.com
+* https://memcachier.com: most advanced managed Memcache
 
 ### ▣ Data science
 - https://www.arangodb.com: Natively store data for graph
