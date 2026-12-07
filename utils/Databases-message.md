@@ -52,6 +52,9 @@
 * https://rethinkdb.com: Real-time push
 * http://rocksdb.org: Persistent key-value for fast storage
 
+### protocol
+* https://grpc.io: high performance, open source universal RPC framework
+
 ### ▣ Relational
 - https://firebirdsql.org
 - https://mariadb.org
