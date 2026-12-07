@@ -12,6 +12,11 @@ Un produit médiocre avec bon marketing BAT un bon produit sans distribution
 Claude constitution
 - https://anthropic.com/constitution
 
+Experts
+- Boris Cherny (claude code)
+- peter steinberger (openclaw)
+- Andrej Karpathy (pilotage automatique chez Tesla)
+
 --------
 - CODE -
 --------
