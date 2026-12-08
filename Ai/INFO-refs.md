@@ -31,15 +31,6 @@ Experts
 - https://opencode.ai/v2/docs
 - https://openagents.org
 
-## Orchestration
-
-- https://crewai.com: "métaphore de l’équipe humaine."
-- https://dust.tt
-- https://langchain.com/langgraph
-- https://microsoft.github.io/autogen/stable/
-- https://github.com/openai/swarm
-- https://vercel.com
-
 ## Customization
 
 **SKILLS**
