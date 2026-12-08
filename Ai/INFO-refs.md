@@ -40,11 +40,6 @@ Experts
 - https://github.com/openai/swarm
 - https://vercel.com
 
-Cli
-- https://herdr.dev
-- https://onorca.dev
-- https://wmux.org
-
 ## Customization
 
 **SKILLS**
