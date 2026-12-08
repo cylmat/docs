@@ -1,18 +1,28 @@
 # prompting
 
+## Exemple auto-correction
 
-Ce qui consomme beaucoup: 
+UN BON PROMPT
+```
+1. Le bon contexte + EXEMPLE
+2. Le prompt, la demande
+3. !!! "Pose-moi les questions nécessaires pour avoir le context optimal pour répondre à cette question"
+ex: "interview me to create a master prompt as a marketer"
+```
+
+## Ce qui consomme beaucoup: 
+
 - historique de conversation (exponentiel)
 - les pièces jointes
 
-Tips
+## Tips
 ```
 Résume tout ce que nous avons fait d'important ici sous forme de "fiche projet" en 300 - 400 tokens maximum : objectifs, décisions clés, état actuel et trois prochaines actions -> puis ouvre une autre conversation
 Upload le fichier, "Créer un fichier .md de ce fichier .pdf -> puis ouvre une autre conversation
 Utiliser les "projets" et "mémoire" Claude
 ```
 
-Exemple
+## Exemple
 
 - historique ~10000 tokens
 - prompt ~8000 tokens
