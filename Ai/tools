@@ -1,7 +1,12 @@
 # Tools
 
+## Automatiseur
+- https://dify.ai: AI agent management
+- https://dust.tt: Build multiplayer AI
+- https://n8n.io: Build the agent. Understand its workflow.
+
 ## Code
-- https://hermesagent.com/
+- https://hermesagent.com
 - https://openclaude.homes: Claude-flow for any agent
 
 ## Make app
@@ -22,3 +27,4 @@
 
 **complex**
 - https://langchain.com
+- https://langflow.org
