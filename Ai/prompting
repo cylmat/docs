@@ -15,12 +15,26 @@ ex: "interview me to create a master prompt as a marketer"
 - historique de conversation (exponentiel)
 - les pièces jointes
 
+-----------------------------------
+-----------------------------------
+-----------------------------------
+
 ## Tips
 ```
 Résume tout ce que nous avons fait d'important ici sous forme de "fiche projet" en 300 - 400 tokens maximum : objectifs, décisions clés, état actuel et trois prochaines actions -> puis ouvre une autre conversation
 Upload le fichier, "Créer un fichier .md de ce fichier .pdf -> puis ouvre une autre conversation
 Utiliser les "projets" et "mémoire" Claude
 ```
+
+## OBJECTIF
+
+- tâche à accomplir (+exemples + règles)
+- gardes-fous (skills/cadrage)
+- objectifs à atteindre (+critères de vérification)
+- "pose moi toutes les questions dont tu as besoin pour réussir"
+- > workspaces (projet/dossier/skills..) + sources/documents
+- > orchestration
+- > routines (cronjob)
 
 ## Exemple
 
