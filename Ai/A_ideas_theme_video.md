@@ -23,6 +23,8 @@
   - Exemple : animation d’un loup en peluche
   - Exemple : déambulation d’un personnage dans la rue
   - Exemple : scène relaxante, comme un feu de bois
+  - Exemple : restauration d'object fictif
+  - Exemple : création d'une maison originale
 
 ## 500 idées de contenu
 
@@ -99,7 +101,7 @@
 | 49 | Le compagnon animé qui découvre le monde | Un personnage récurrent explore une forêt, un marché ou une ville | Personnage original, décors et dialogues |
 | 50 | Paysages animés pour faire une pause | Pluie sur une serre, feu de bois, cabine de train ou village enneigé | Boucle visuelle et ambiance sonore créée ou autorisée |
 
-## Eviter les arnaques en ligne
+ex: Eviter les arnaques en ligne
 
 - Astuce de format : présente chaque sujet en trois temps — le scénario, le signe qui doit alerter, le réflexe à adopter. Pour les vidéos sur une arnaque précise, évite de montrer un lien frauduleux actif ou des données personnelles : utilise plutôt une capture fictive et rappelle les canaux de signalement adaptés.
 - Adaptées à des formats courts ou à des tutoriels plus détaillés. Elles couvrent notamment le phishing, les faux sites marchands, les arnaques à la livraison, les faux supports techniques et les fausses commandes, des modes opératoires signalés par cybermalveillance.
@@ -108,6 +110,30 @@
 2 Les 5 indices qui révèlent un faux e-mail de banque
 3 Comment vérifier l’adresse réelle d’un lien avant de cliquer
 ...
+
+## Restauration / Création d'objets fictifs
+
+- Pour te distinguer, donne à chaque épisode une idée singulière, une progression cohérente et un résultat visuellement crédible. Par exemple : « Une montre ancienne transformée en objet steampunk » ou « Une chaîne de vélo réinventée en accessoire de décoration ». Évite de simplement répéter le même montage avec un objet différent.
+- Bon potentiel, particulièrement en vidéos courtes pour les transformations spectaculaires et en formats plus longs pour raconter l’objet et détailler le processus. Le meilleur positionnement serait de ne pas faire croire à une restauration réelle si tout est généré par IA, mais d’assumer le côté atelier imaginaire / créations impossibles.
+
+| Priorité | Format | Exemple de vidéo |
+|---:|---|---|
+| 1 | **Transformation d’un objet usé en objet magnifique** | Une vieille montre rouillée devient une montre mécanique dorée, avec cadran en nacre. |
+| 2 | **Création impossible à partir d’un objet banal** | Une chaîne de vélo se métamorphose en sabre fantastique — en précisant que c’est une création fictive, pas un vrai tutoriel. |
+| 3 | **Nettoyage ou restauration spectaculaire** | Une statue couverte de mousse retrouve progressivement ses couleurs et ses détails. |
+| 4 | **Métamorphose d’une matière** | Un bloc de bois se transforme en vague sculptée, ou du métal liquide en rose chromée. |
+| 5 | **Construction accélérée** | Une cabane miniature se construit dans une noix, étape après étape, jusqu’au plan final. |
+| 6 | **Transformation d’un lieu** | Une pièce abandonnée devient un atelier chaleureux, avec une transition fluide entre l’avant et l’après. |
+| 7 | **Objets impossibles, mais visuellement cohérents** | Une lampe faite de verre liquide, une horloge en fleurs ou un véhicule inspiré d’un insecte. |
+| 8 | **Répétition, alignement et symétrie** | Des pièces s’assemblent avec précision pour former un motif ou un mécanisme décoratif. |
+| 9 | **Miniatures et mondes cachés** | Une petite ville se révèle à l’intérieur d’une montre, d’un livre ou d’une ampoule. |
+| 10 | **Boucle visuelle parfaite** | Un objet se démonte, se transforme, puis revient exactement à son état initial. |
+
+- Restauration imaginaire d’un objet ancien : montre, appareil photo, jouet mécanique ou instrument de musique.  
+- Métamorphose créative d’un objet récupéré : chaîne de vélo, ressort, vieux clavier ou engrenages.  
+- Miniature révélée à l’intérieur d’un objet : c’est très visuel et ça donne une petite surprise à la fin.
+
+À noter : si la vidéo peut faire croire qu’une vraie restauration ou fabrication a eu lieu, indique clairement qu’il s’agit d’une visualisation générée par IA.
 
 ## Documentaires
 
