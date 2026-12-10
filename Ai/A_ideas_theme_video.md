@@ -99,6 +99,16 @@
 | 49 | Le compagnon animé qui découvre le monde | Un personnage récurrent explore une forêt, un marché ou une ville | Personnage original, décors et dialogues |
 | 50 | Paysages animés pour faire une pause | Pluie sur une serre, feu de bois, cabine de train ou village enneigé | Boucle visuelle et ambiance sonore créée ou autorisée |
 
+## Eviter les arnaques en ligne
+
+- Astuce de format : présente chaque sujet en trois temps — le scénario, le signe qui doit alerter, le réflexe à adopter. Pour les vidéos sur une arnaque précise, évite de montrer un lien frauduleux actif ou des données personnelles : utilise plutôt une capture fictive et rappelle les canaux de signalement adaptés.
+- Adaptées à des formats courts ou à des tutoriels plus détaillés. Elles couvrent notamment le phishing, les faux sites marchands, les arnaques à la livraison, les faux supports techniques et les fausses commandes, des modes opératoires signalés par cybermalveillance.
+
+1 Comment repérer un SMS de phishing en moins de 30 secondes
+2 Les 5 indices qui révèlent un faux e-mail de banque
+3 Comment vérifier l’adresse réelle d’un lien avant de cliquer
+...
+
 ## Documentaires
 
 | Rang | Concept de chaîne documentaire | Pourquoi le sujet peut durer | Exemples de séries récurrentes | Facilité de production |
