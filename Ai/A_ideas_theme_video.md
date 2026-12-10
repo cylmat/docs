@@ -155,7 +155,7 @@ ex: Eviter les arnaques en ligne
 | 14 | L’évolution d’une technologie | On peut raconter les prototypes, les usages, les échecs et les conséquences sociales. | Appareils photo, batteries, moteurs, satellites, robots | Moyenne : actualiser les sujets récents |
 | 15 | Comment un événement a changé une ville | Un événement local peut éclairer l’urbanisme, l’économie et la mémoire collective. | Une exposition universelle, une catastrophe, l’arrivée d’une ligne de train | Moyenne |
 
-### Structure proposée pour une chaîne faceless
+- Structure proposée pour une chaîne faceless
 
 Pour une chaîne faceless, je testerais des documentaires de 8 à 15 minutes, puis des Shorts tirés de chaque épisode.
 
@@ -163,6 +163,23 @@ Pour une chaîne faceless, je testerais des documentaires de 8 à 15 minutes, pu
 2. **Un récit clair** : origine du système, étapes et personnes impliquées.
 3. **Un détail surprenant, mais vérifié.**
 4. **Une conclusion** qui répond à la question et ouvre sur un épisode lié.
+
+## Satisfying vidéos
+
+| Rang | Type de vidéo | Exemple de scène à générer |
+|---:|---|---|
+| 1 | ASMR | Gros plan sur une texture colorée et texturé qu’on étire lentement, presse ou fait craquer ; sons doux et nets. |
+| 2 | Écrasement hydraulique | Une presse écrase lentement un objet visuellement intéressant — par exemple une boule de gelée ou un bloc de cire — dans un plan fixe. |
+| 3 | Sable cinétique | Une lame coupe un bloc de sable cinétique en deux ; les bords restent nets avant de s’effriter. |
+| 4 | Nettoyage avant/après | Une surface très sale est nettoyée progressivement jusqu’à révéler une couleur ou un motif éclatant. |
+| 5 | Restauration d’objet | Un objet ancien ou terni est restauré étape par étape et retrouve un aspect impeccable. |
+| 6 | Nettoyage au jet haute pression | Un jet d’eau enlève une couche de saleté en laissant apparaître une surface propre, ligne après ligne. |
+| 7 | Rangement esthétique | Des objets colorés sont rangés méthodiquement dans des bocaux ou sur des étagères, avec des petits sons de clic. |
+| 8 | Découpe de fruits | Un couteau tranche lentement un fruit en verre translucide, avec une coupe propre et un rendu brillant. |
+| 9 | Coulée et moulage | Une matière colorée est versée dans un moule puis se solidifie en une forme parfaitement lisse. |
+| 10 | Découpe de savon | Un savon coloré est taillé en fines couches ou en copeaux réguliers, en gros plan. |
+
+- Les vidéos « oddly satisfying » les plus populaires sont souvent celles de slime en ASMR — malaxage, étirements et textures, suivies par le nettoyage transformateur (lavage haute pression, tapis, objets) et la restauration d’objets.
 
 ## Micro-drama
 
